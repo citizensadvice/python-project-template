@@ -10,7 +10,7 @@ dependencies = []
 dev = [
     "pytest>=9.2.0",
     "ruff>=0.17.6",
-    "ty>=0.0.99",
+    "ty>=1.4.0",
 ]
 
 [build-system]
